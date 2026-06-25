@@ -1,0 +1,17 @@
+{
+  "defaultBasemapId": "internal-streets",
+  "basemaps": [
+    {
+      "id": "internal-streets",
+      "title": "Internal Streets",
+      "serviceUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer",
+      "serviceType": "tiled"
+    },
+    {
+      "id": "internal-imagery",
+      "title": "Internal Imagery",
+      "serviceUrl": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "serviceType": "tiled"
+    }
+  ]
+}
